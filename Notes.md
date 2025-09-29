@@ -35,7 +35,7 @@
 | Security & Detection  | Threat Detection       | PCAP & log file investigations.                                            | Wireshark, log parsing |
 | Security & Defense    | pfSense Firewall       | Routing, firewall rules, VPNs, segmentation.                               | pfSense in VirtualBox |
 | Security & Defense    | Network Segmentation   | Divide networks for security & containment.                                | VLANs, pfSense setup |
-| OSINT                 | Google Dorking         | Advanced search operators for discovery (OSINT).                           | `"inurl:admin"`, `"filetype:pdf"` ⚠️ Ethical use only |
+| OSINT                 | Google Dorking         | Advanced search operators for discovery (OSINT).                           | site: |
 
 ---
 
