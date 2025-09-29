@@ -1,4 +1,4 @@
-# Module 1: Networking and Systems Administration 
+# Module 1: Networking 
 
 ## My Learning Journey  
 * In this module I stepped into the world of networking and system administration.  
