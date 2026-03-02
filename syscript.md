@@ -41,4 +41,4 @@ sudo ./syscript_sysadmin.sh
 
 ---
 
-→ [View source](../Scripts/syscript/) | [← Home](Home)
+→ [View source](https://github.com/CMD126/ICC-03-Personal-Repo/tree/main/Scripts/syscript) | [← Home](Home)
