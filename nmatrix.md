@@ -40,4 +40,4 @@ sudo ./nmatrix_nmap_scanner.sh
 
 ---
 
-→ [View source](../Scripts/nmatrix/) | [← Home](Home)
+→ [View source](https://github.com/CMD126/ICC-03-Personal-Repo/tree/main/Scripts/NMATRIX) | [← Home](Home)
